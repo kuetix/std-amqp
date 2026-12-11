@@ -1,0 +1,675 @@
+{
+  "amqp/conn": {
+    "info": {
+      "go_module": "github.com/kuetix/std-amqp",
+      "namespace": "amqp",
+      "class": "conn",
+      "label": "Conn Module",
+      "description": "Handles conn operations for amqp service"
+    },
+    "methods": [
+      {
+        "value": "Close",
+        "label": "Close(handle string) (out0 domain.FlowStepResult)",
+        "names": "Close(handle) out0",
+        "types": "Close(string) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-amqp",
+          "file_path": "modules/amqp/transitions/conn.go",
+          "module_path": "modules",
+          "namespace": "amqp",
+          "class": "conn",
+          "name": "Close",
+          "receiver_type": "*connTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "handle"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "List",
+        "label": "List() (out0 domain.FlowStepResult)",
+        "names": "List() out0",
+        "types": "List() domain.FlowStepResult",
+        "description": "Function with 0 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-amqp",
+          "file_path": "modules/amqp/transitions/conn.go",
+          "module_path": "modules",
+          "namespace": "amqp",
+          "class": "conn",
+          "name": "List",
+          "receiver_type": "*connTransitions",
+          "num_in": 0,
+          "num_out": 1,
+          "arg_types": null,
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": null,
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "Open",
+        "label": "Open(config map[string]interface{}) (out0 domain.FlowStepResult)",
+        "names": "Open(config) out0",
+        "types": "Open(map[string]interface{}) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-amqp",
+          "file_path": "modules/amqp/transitions/conn.go",
+          "module_path": "modules",
+          "namespace": "amqp",
+          "class": "conn",
+          "name": "Open",
+          "receiver_type": "*connTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "map[string]interface{}"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "config"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "Close",
+        "label": "Close(handle string) (out0 domain.FlowStepResult)",
+        "names": "Close(handle) out0",
+        "types": "Close(string) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-amqp",
+          "file_path": "modules/amqp/transitions/conn.go",
+          "module_path": "modules",
+          "namespace": "amqp",
+          "class": "conn",
+          "name": "Close",
+          "receiver_type": "*connTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "handle"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "List",
+        "label": "List() (out0 domain.FlowStepResult)",
+        "names": "List() out0",
+        "types": "List() domain.FlowStepResult",
+        "description": "Function with 0 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-amqp",
+          "file_path": "modules/amqp/transitions/conn.go",
+          "module_path": "modules",
+          "namespace": "amqp",
+          "class": "conn",
+          "name": "List",
+          "receiver_type": "*connTransitions",
+          "num_in": 0,
+          "num_out": 1,
+          "arg_types": null,
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": null,
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "Open",
+        "label": "Open(config map[string]interface{}) (out0 domain.FlowStepResult)",
+        "names": "Open(config) out0",
+        "types": "Open(map[string]interface{}) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-amqp",
+          "file_path": "modules/amqp/transitions/conn.go",
+          "module_path": "modules",
+          "namespace": "amqp",
+          "class": "conn",
+          "name": "Open",
+          "receiver_type": "*connTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "map[string]interface{}"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "config"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      }
+    ]
+  },
+  "amqp/consumer": {
+    "info": {
+      "go_module": "github.com/kuetix/std-amqp",
+      "namespace": "amqp",
+      "class": "consumer",
+      "label": "Consumer Module",
+      "description": "Handles consumer operations for amqp service"
+    },
+    "methods": [
+      {
+        "value": "Accept",
+        "label": "Accept(handle string, deliveryId string) (out0 domain.FlowStepResult)",
+        "names": "Accept(handle, deliveryId) out0",
+        "types": "Accept(string, string) domain.FlowStepResult",
+        "description": "Function with 2 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-amqp",
+          "file_path": "modules/amqp/transitions/consumer.go",
+          "module_path": "modules",
+          "namespace": "amqp",
+          "class": "consumer",
+          "name": "Accept",
+          "receiver_type": "*consumerTransitions",
+          "num_in": 2,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "handle",
+            "deliveryId"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "Detach",
+        "label": "Detach(handle string, address string, durable string) (out0 domain.FlowStepResult)",
+        "names": "Detach(handle, address, durable) out0",
+        "types": "Detach(string, string, string) domain.FlowStepResult",
+        "description": "Function with 3 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-amqp",
+          "file_path": "modules/amqp/transitions/consumer.go",
+          "module_path": "modules",
+          "namespace": "amqp",
+          "class": "consumer",
+          "name": "Detach",
+          "receiver_type": "*consumerTransitions",
+          "num_in": 3,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "string",
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "handle",
+            "address",
+            "durable"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "Receive",
+        "label": "Receive(handle string, address string, config map[string]interface{}) (out0 domain.FlowStepResult)",
+        "names": "Receive(handle, address, config) out0",
+        "types": "Receive(string, string, map[string]interface{}) domain.FlowStepResult",
+        "description": "Function with 3 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-amqp",
+          "file_path": "modules/amqp/transitions/consumer.go",
+          "module_path": "modules",
+          "namespace": "amqp",
+          "class": "consumer",
+          "name": "Receive",
+          "receiver_type": "*consumerTransitions",
+          "num_in": 3,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "string",
+            "map[string]interface{}"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "handle",
+            "address",
+            "config"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "Take",
+        "label": "Take(handle string, address string, config map[string]interface{}) (out0 domain.FlowStepResult)",
+        "names": "Take(handle, address, config) out0",
+        "types": "Take(string, string, map[string]interface{}) domain.FlowStepResult",
+        "description": "Function with 3 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-amqp",
+          "file_path": "modules/amqp/transitions/consumer.go",
+          "module_path": "modules",
+          "namespace": "amqp",
+          "class": "consumer",
+          "name": "Take",
+          "receiver_type": "*consumerTransitions",
+          "num_in": 3,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "string",
+            "map[string]interface{}"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "handle",
+            "address",
+            "config"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "Accept",
+        "label": "Accept(handle string, deliveryId string) (out0 domain.FlowStepResult)",
+        "names": "Accept(handle, deliveryId) out0",
+        "types": "Accept(string, string) domain.FlowStepResult",
+        "description": "Function with 2 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-amqp",
+          "file_path": "modules/amqp/transitions/consumer.go",
+          "module_path": "modules",
+          "namespace": "amqp",
+          "class": "consumer",
+          "name": "Accept",
+          "receiver_type": "*consumerTransitions",
+          "num_in": 2,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "handle",
+            "deliveryId"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "Release",
+        "label": "Release(handle string, deliveryId string) (out0 domain.FlowStepResult)",
+        "names": "Release(handle, deliveryId) out0",
+        "types": "Release(string, string) domain.FlowStepResult",
+        "description": "Function with 2 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-amqp",
+          "file_path": "modules/amqp/transitions/consumer.go",
+          "module_path": "modules",
+          "namespace": "amqp",
+          "class": "consumer",
+          "name": "Release",
+          "receiver_type": "*consumerTransitions",
+          "num_in": 2,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "handle",
+            "deliveryId"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "Reject",
+        "label": "Reject(handle string, deliveryId string) (out0 domain.FlowStepResult)",
+        "names": "Reject(handle, deliveryId) out0",
+        "types": "Reject(string, string) domain.FlowStepResult",
+        "description": "Function with 2 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-amqp",
+          "file_path": "modules/amqp/transitions/consumer.go",
+          "module_path": "modules",
+          "namespace": "amqp",
+          "class": "consumer",
+          "name": "Reject",
+          "receiver_type": "*consumerTransitions",
+          "num_in": 2,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "handle",
+            "deliveryId"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "Detach",
+        "label": "Detach(handle string, address string, durable string) (out0 domain.FlowStepResult)",
+        "names": "Detach(handle, address, durable) out0",
+        "types": "Detach(string, string, string) domain.FlowStepResult",
+        "description": "Function with 3 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-amqp",
+          "file_path": "modules/amqp/transitions/consumer.go",
+          "module_path": "modules",
+          "namespace": "amqp",
+          "class": "consumer",
+          "name": "Detach",
+          "receiver_type": "*consumerTransitions",
+          "num_in": 3,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "string",
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "handle",
+            "address",
+            "durable"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "Receive",
+        "label": "Receive(handle string, address string, config map[string]interface{}) (out0 domain.FlowStepResult)",
+        "names": "Receive(handle, address, config) out0",
+        "types": "Receive(string, string, map[string]interface{}) domain.FlowStepResult",
+        "description": "Function with 3 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-amqp",
+          "file_path": "modules/amqp/transitions/consumer.go",
+          "module_path": "modules",
+          "namespace": "amqp",
+          "class": "consumer",
+          "name": "Receive",
+          "receiver_type": "*consumerTransitions",
+          "num_in": 3,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "string",
+            "map[string]interface{}"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "handle",
+            "address",
+            "config"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "Reject",
+        "label": "Reject(handle string, deliveryId string) (out0 domain.FlowStepResult)",
+        "names": "Reject(handle, deliveryId) out0",
+        "types": "Reject(string, string) domain.FlowStepResult",
+        "description": "Function with 2 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-amqp",
+          "file_path": "modules/amqp/transitions/consumer.go",
+          "module_path": "modules",
+          "namespace": "amqp",
+          "class": "consumer",
+          "name": "Reject",
+          "receiver_type": "*consumerTransitions",
+          "num_in": 2,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "handle",
+            "deliveryId"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "Release",
+        "label": "Release(handle string, deliveryId string) (out0 domain.FlowStepResult)",
+        "names": "Release(handle, deliveryId) out0",
+        "types": "Release(string, string) domain.FlowStepResult",
+        "description": "Function with 2 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-amqp",
+          "file_path": "modules/amqp/transitions/consumer.go",
+          "module_path": "modules",
+          "namespace": "amqp",
+          "class": "consumer",
+          "name": "Release",
+          "receiver_type": "*consumerTransitions",
+          "num_in": 2,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "handle",
+            "deliveryId"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "Take",
+        "label": "Take(handle string, address string, config map[string]interface{}) (out0 domain.FlowStepResult)",
+        "names": "Take(handle, address, config) out0",
+        "types": "Take(string, string, map[string]interface{}) domain.FlowStepResult",
+        "description": "Function with 3 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-amqp",
+          "file_path": "modules/amqp/transitions/consumer.go",
+          "module_path": "modules",
+          "namespace": "amqp",
+          "class": "consumer",
+          "name": "Take",
+          "receiver_type": "*consumerTransitions",
+          "num_in": 3,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "string",
+            "map[string]interface{}"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "handle",
+            "address",
+            "config"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      }
+    ]
+  },
+  "amqp/producer": {
+    "info": {
+      "go_module": "github.com/kuetix/std-amqp",
+      "namespace": "amqp",
+      "class": "producer",
+      "label": "Producer Module",
+      "description": "Handles producer operations for amqp service"
+    },
+    "methods": [
+      {
+        "value": "Send",
+        "label": "Send(handle string, address string, body interface{}, config map[string]interface{}) (out0 domain.FlowStepResult)",
+        "names": "Send(handle, address, body, config) out0",
+        "types": "Send(string, string, interface{}, map[string]interface{}) domain.FlowStepResult",
+        "description": "Function with 4 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-amqp",
+          "file_path": "modules/amqp/transitions/producer.go",
+          "module_path": "modules",
+          "namespace": "amqp",
+          "class": "producer",
+          "name": "Send",
+          "receiver_type": "*producerTransitions",
+          "num_in": 4,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "string",
+            "interface{}",
+            "map[string]interface{}"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "handle",
+            "address",
+            "body",
+            "config"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "Send",
+        "label": "Send(handle string, address string, body interface{}, config map[string]interface{}) (out0 domain.FlowStepResult)",
+        "names": "Send(handle, address, body, config) out0",
+        "types": "Send(string, string, interface{}, map[string]interface{}) domain.FlowStepResult",
+        "description": "Function with 4 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-amqp",
+          "file_path": "modules/amqp/transitions/producer.go",
+          "module_path": "modules",
+          "namespace": "amqp",
+          "class": "producer",
+          "name": "Send",
+          "receiver_type": "*producerTransitions",
+          "num_in": 4,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "string",
+            "interface{}",
+            "map[string]interface{}"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "handle",
+            "address",
+            "body",
+            "config"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      }
+    ]
+  }
+}

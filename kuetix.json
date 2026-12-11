@@ -1,0 +1,9 @@
+{
+  "name": "kuetix/amqp",
+  "type": "package",
+  "description": "Kuetix engine package: AMQP 1.0 client transitions (open, send, receive, accept/release/reject, close) so a WSL workflow can talk to any AMQP 1.0 broker, including kqm, ActiveMQ and Artemis",
+  "version": "0.1.0",
+  "engine": "v1.2.0",
+  "publisher": "",
+  "keywords": ["kuetix", "kuetix/amqp", "amqp", "amqp1.0", "messaging", "package", "module"]
+}
